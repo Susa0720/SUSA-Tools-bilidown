@@ -1,0 +1,8 @@
+{
+  "id": "bilidown",
+  "name": "bilidown",
+  "entry": "run.bat",
+  "version": "1.0.0",
+  "description": "B站视频 / 番剧 / 合集下载器，支持最高画质与断点续传",
+  "icon": "assets/icon.png"
+}
