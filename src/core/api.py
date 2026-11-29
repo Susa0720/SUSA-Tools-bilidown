@@ -67,6 +67,8 @@ def sess():
             s.cookies.set(k, v, domain=".bilibili.com")
         _tls.s = s
         _tls.ver = _cookie_ver
+    # 每次取会话都刷一遍：开关一动，下一次请求就换路（连接池按代理地址分开，不会串）
+    s.proxies = _proxies()
     return s
 
 
