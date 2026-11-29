@@ -1,6 +1,9 @@
 # --- 构建产物（发布用，不进仓库） ---
 dist/
 
+# --- 自带的 Python / ffmpeg 运行时（130 MB，只进 Release 附件） ---
+src/bin/
+
 # --- Python ---
 __pycache__/
 *.py[cod]

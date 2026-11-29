@@ -27,6 +27,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 STATIC = os.path.join(BASE, "static")
 
 sys.path.insert(0, BASE)
+sys.path.insert(0, os.path.join(BASE, "vendor"))
 from core import parse as bparse  # noqa: E402
 from core import api as bapi      # noqa: E402
 from core import auth as bauth
