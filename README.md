@@ -1,5 +1,7 @@
 # bilidown
 
+> 装进工具箱后显示为 **Bilibili解析**
+
 只可意会不可言传，搭配 [SUSA Toolbox](https://github.com/Susa0720/SUSA-Toolbox) 食用最佳。
 
 ![界面](docs/screenshot.png)

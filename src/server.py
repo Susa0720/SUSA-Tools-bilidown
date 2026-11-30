@@ -34,7 +34,7 @@ from core import auth as bauth
 from core import settings as bset    # noqa: E402
 from core import downloader       # noqa: E402
 
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 
 # 单用户本地工具：解析结果放在全局，一次只服务一个任务
 STATE = {"model": None, "lock": threading.Lock()}
